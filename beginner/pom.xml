@@ -26,6 +26,19 @@
             <version>${itext.version}</version>
             <type>pom</type>
         </dependency>
+
+        <!-- Bouncy Castle 适配器：提供 iText 签名所需的密码学功能实现 -->
+        <dependency>
+            <groupId>com.itextpdf</groupId>
+            <artifactId>bouncy-castle-adapter</artifactId>
+            <version>${itext.version}</version>
+        </dependency>
+
+        <dependency>
+            <groupId>org.bouncycastle</groupId>
+            <artifactId>bcprov-jdk18on</artifactId>
+            <version>1.84</version>
+        </dependency>
     </dependencies>
 
     <build>
