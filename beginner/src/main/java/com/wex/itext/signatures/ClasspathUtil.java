@@ -19,10 +19,10 @@ public class ClasspathUtil {
      * @since 2026/09/01 13:20
      **/
     public static String getResourcePath(String resource) {
-        return Objects.requireNonNull(ClasspathUtil.class.getClassLoader().getResource(resource)).getPath();
+        return Objects.requireNonNull(ClasspathUtil.class.getClassLoader().getResource(resource), "Resource not found: " + resource).getPath();
     }
 
     public static void main(String[] args) {
-        System.out.println(getResourcePath("encryption/certificate.p12"));
+        System.out.println(getResourcePath("img/1t3xt.gif"));
     }
 }
