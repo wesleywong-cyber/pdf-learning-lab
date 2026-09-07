@@ -120,9 +120,9 @@ public class C2_07_SignatureAppearances {
         signerProps.setFieldName(name);
 
         // 创建签名外观：setContent(name, description) 同时设置签名者名称和描述文本
-        // 第一个参数为空字符串表示不显示签名者名称，仅显示描述 "Signed by iText"
         SignatureFieldAppearance appearance = new SignatureFieldAppearance(SignerProperties.IGNORED_ID);
-        appearance.setContent("", "Signed by iText9.7.0");
+        // 只设置Content，仅显示描述 "Signed by iText"
+        appearance.setContent("iText9.7.0");
         signerProps.setSignatureAppearance(appearance);
         signer.setSignerProperties(signerProps);
 
@@ -232,7 +232,7 @@ public class C2_07_SignatureAppearances {
 
         C2_07_SignatureAppearances app = new C2_07_SignatureAppearances();
         String signatureName = "Signature1";
-        String location = "Ghent";
+        String location = "CD";
 
         // 示例 1：仅描述文本
         app.sign1(SRC, signatureName, DEST + RESULT_FILES[0], chain, pk,
@@ -242,16 +242,16 @@ public class C2_07_SignatureAppearances {
         // 示例 2：名称 + 描述文本
         app.sign2(SRC, signatureName, DEST + RESULT_FILES[1], chain, pk,
                 DigestAlgorithms.SHA256, provider.getName(), PdfSigner.CryptoStandard.CMS,
-                "Appearance 2", location);
+                "Appearance t2", location);
 
         // 示例 3：描述文本 + 图像
-        app.sign3(SRC, signatureName, DEST + RESULT_FILES[2], chain, pk,
-                DigestAlgorithms.SHA256, provider.getName(), PdfSigner.CryptoStandard.CMS,
-                "Appearance 3", location, image);
+//        app.sign3(SRC, signatureName, DEST + RESULT_FILES[2], chain, pk,
+//                DigestAlgorithms.SHA256, provider.getName(), PdfSigner.CryptoStandard.CMS,
+//                "Appearance 3", location, image);
 
         // 示例 4：仅图像
-        app.sign4(SRC, signatureName, DEST + RESULT_FILES[3], chain, pk,
-                DigestAlgorithms.SHA256, provider.getName(), PdfSigner.CryptoStandard.CMS,
-                "Appearance 4", location, image);
+//        app.sign4(SRC, signatureName, DEST + RESULT_FILES[3], chain, pk,
+//                DigestAlgorithms.SHA256, provider.getName(), PdfSigner.CryptoStandard.CMS,
+//                "Appearance 4", location, image);
     }
 }

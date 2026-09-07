@@ -27,6 +27,13 @@
             <type>pom</type>
         </dependency>
 
+        <!-- iText pdfHTML：将 HTML/CSS 转换为 PDF（独立版本号，需与 itext-core 大版本兼容） -->
+        <dependency>
+            <groupId>com.itextpdf</groupId>
+            <artifactId>html2pdf</artifactId>
+            <version>6.2.0</version>
+        </dependency>
+
         <!-- Bouncy Castle 适配器：提供 iText 签名所需的密码学功能实现 -->
         <dependency>
             <groupId>com.itextpdf</groupId>
