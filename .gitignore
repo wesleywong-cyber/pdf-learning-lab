@@ -34,3 +34,5 @@ temp/
 *.iws
 *.iml
 *.ipr
+
+*.p12
